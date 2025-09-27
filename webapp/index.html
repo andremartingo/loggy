@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>My Electron App</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+    <style>body{font:16px -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial}</style>
+  </head>
+  <body>
+    <h1>Hello from Loggy👋</h1>
+    <p id="info"></p>
+    <script>
+      // uses the safe bridge from preload.js
+      document.getElementById('info').textContent =
+        `${window.appInfo.name} v${window.appInfo.version}`;
+    </script>
+  </body>
+</html>
